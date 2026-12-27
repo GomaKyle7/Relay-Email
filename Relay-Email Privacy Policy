@@ -1,0 +1,9 @@
+Relay E-Mail is a private, local-first email client developed by Keepform.
+
+Data Storage & Privacy
+
+Local First: Your emails, account credentials, and settings are stored locally on your device.
+
+Google / Microsoft OAuth2: When you sign in with Google or Microsoft, Relay uses OAuth2 access tokens strictly to connect directly from your device to your mail server (IMAP/SMTP) to read, sync, and send your email.
+
+No Third-Party Selling: Relay does not sell, rent, or share your personal data or email contents with any third party.
